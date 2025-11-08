@@ -1,0 +1,32 @@
+cat > .gitignore << "EOF"
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+
+# Envs
+.env
+.venv
+venv/
+ENV/
+
+# SO
+.DS_Store
+Thumbs.db
+EOF
+
+# 6) Dependencias mínimas (ajusta si usaste otras)
+cat > requirements.txt << "EOF"
+river
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+EOF
